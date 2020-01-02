@@ -18,5 +18,6 @@
 In the second image where Semantic Segmentation is applied, the category ( chair ) is one of the outputs, all chairs are colored the same. In the third image, the Instance Segmentation, goes a step further and separates the instances ( the chairs ) from one another apart from identifying the category ( chair ) in the first step.
 
 
-[The referred Link](https://datascience.stackexchange.com/questions/52015/what-is-the-difference-between-semantic-segmentation-object-detection-and-insta)
+[The referred Link](https://datascience.stackexchange.com/questions/52015/what-is-the-difference-between-semantic-segmentation-object-detection-and-insta).
+
 [The reference ](https://towardsdatascience.com/understanding-semantic-segmentation-with-unet-6be4f42d4b47)
