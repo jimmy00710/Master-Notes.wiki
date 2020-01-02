@@ -3,7 +3,9 @@
 * **Semantic Segmentation** : is a technique that detects , for each pixel , the object category it belongs to , all object categories ( labels ) must be known to the model.
 ![Semantic Segmenation](https://miro.medium.com/max/1058/1*nXlx7s4wQhVgVId8qkkMMA.png)
 * The goal of semantic image segmentation is to label each pixel of an image with a corresponding class of what is being represented. Because we’re predicting for every pixel in the image, this task is commonly referred to as dense prediction.
-* The expected output in semantic segmentation are not just labels and bounding box parameters. The output itself is a high resolution image (typically of the same size as input image) in which each pixel is classified to a particular class. Thus it is a pixel level image classification
+* The expected output in semantic segmentation are not just labels and bounding box parameters. The output itself is a high resolution image (typically of the same size as input image) in which each pixel is classified to a particular class. Thus it is a pixel level image classification.
+
+
 
 
 
