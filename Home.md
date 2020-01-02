@@ -1,10 +1,8 @@
 # Segmentation Types 
 
-## Semantic Segmentation : 
-* is a technique that detects , for each pixel , the object category it belongs to , all object categories ( labels ) must be known to the model.
+* Semantic Segmentation : is a technique that detects , for each pixel , the object category it belongs to , all object categories ( labels ) must be known to the model.
 
-## Instance Segmentation : 
-* same as Semantic Segmentation, but dives a bit deeper, it identifies , for each pixel, the object instance it belongs to.
+* Instance Segmentation : same as Semantic Segmentation, but dives a bit deeper, it identifies , for each pixel, the object instance it belongs to.
 
 ![](https://i.stack.imgur.com/MEB9F.png)
 
